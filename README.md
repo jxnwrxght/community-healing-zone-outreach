@@ -1,124 +1,73 @@
-# Nonprofit Lead Sourcing & Outreach Automation
+# Community Healing Zone: AI-Assisted Partner Outreach
 
-A workflow automation case study focused on helping a local non profit identify, qualify, and connect with local churches and organizations for clothing donation partnerships.
+**Volunteer project** · Founder & Community Outreach Lead (Volunteer), since August 2024 · Washington, DC
 
-Built to reduce research time, improve outreach quality, and support monthly homeless outreach events in Washington DC.
-
----
-
-## Results at a Glance
-
-- 45.94% reduction in processing time
-- 84.98% increase in lead sourcing throughput
-- 7.69 → 14.23 leads per hour
-- +32.69 additional leads per 5-hour work session
-- Supported real-world partnership development for Community Healing Zone
-
-![Efficiency Impact](images/efficiency-impact.png)
-
-![Throughput Comparison](images/throughput-comparison.png)
-
-![Time Reduction Per Lead](images/time-reduction-per-lead.png)
+![A Community Healing Zone volunteer giving a free haircut at a monthly outreach event (guest's face blurred)](images/chz-haircut-outreach.jpg)
 
 ---
 
 ## Background
 
-Two years ago, I founded a community outreach initiative called Community Healing Zone. Through monthly events, our volunteers distributed clothing, hygiene supplies, and free haircuts to individuals experiencing homelessness in the Washington, DC area.
+In August 2024 I started Community Healing Zone, a volunteer-run mutual aid group in Washington, DC. Once a month a small team of 4 to 5 volunteers sets up outdoors and gives free haircuts, clothing and hygiene supplies to neighbors experiencing homelessness. Each event serves about 40 to 50 people.
 
-Early growth came primarily through friends, family, and personal networks. Over time, donations began arriving faster than we could distribute them, and we eventually ran out of storage space. It became clear that relying solely on personal connections would limit the organization's ability to grow.
+At first, donations came from friends and family. That worked until it didn't: we needed steadier partners, and local churches with outreach programs were the natural fit. The trouble was the time it took to find the right ones and write to each of them properly.
 
-Churches felt like a natural next source of partnerships and support, but researching organizations, identifying contacts, drafting outreach, and tracking communication manually was extremely time-consuming.
+## The problem
 
-This project explored whether AI-assisted workflows could increase outreach capacity while still preserving personalization and human judgment.
+Every new partner meant the same manual steps:
 
-## Problem
+- find a church or organization nearby
+- read its website to see if it already does community outreach
+- find the right contact
+- write a personal email that actually speaks to its mission
+- log it and follow up
 
-The initial outreach process relied on manually:
+Doing that well took close to 8 minutes per organization, and that's volunteer time.
 
-- Researching potential partner organizations
-- Identifying outreach contacts
-- Reviewing websites and mission alignment
-- Drafting personalized outreach messages
-- Tracking outreach activity
+## What I changed
 
-As outreach volume increased, the process became difficult to scale efficiently. 
+Nothing fancy. I wrote a set of reusable AI prompts for the research and drafting steps, and paired them with a simple tracking sheet with clear qualification criteria (active social media, an events calendar, an outreach or service page, and so on).
 
-## Approach
+- The AI helped summarize each organization and draft a first version of the email.
+- I reviewed and personalized every message myself before it was sent. Nothing went out automatically.
 
-To establish a baseline, I timed the full outreach process across multiple organizations, including research, qualification, contact discovery, outreach drafting, and logging.
-
-## Redesigned Workflow
-
-The redesigned workflow standardized research, qualification, outreach generation, and tracking while maintaining personalized communication with prospective partners.
-
-The redesign featured an AI-assisted workflow that supports: 
-
-1. Organization Discovery
-2. Qualification & Research
-3. Contact Identification
-4. Personalized Outreach Creation
-5. Follow-Up & Partnership Development
-   
-![Community Healing Zone Workflow](images/nonprofit-workflow-diagram.png)
-
-## Research & Qualification Dashboard
-
-A structured dashboard was used to track organizations, qualification criteria, outreach status, contact information, and partnership opportunities.
-
-![Research Dashboard](images/outreach-dashboard.png)
-
-Sensitive contact information has been removed for privacy.
-Human review remained part of the process before any communication was sent.
-
-## Personalized Outreach Example
-
-Rather than sending generic mass emails, each organization received outreach tailored to its mission, programs, and community involvement.
-
-The workflow emphasized personalization over volume.
-
-![Personalized Outreach Example](images/outreach-email-example.png)
+![The outreach workflow, from finding an organization to follow-up](images/nonprofit-workflow-diagram.png)
 
 ## Results
 
-Pilot Results
+I timed the old way and the new way on 10 organizations each.
 
-- 10 organizations evaluated
-- Manual baseline established
-- AI-assisted comparison conducted
+| | Manual | AI-assisted |
+| --- | --- | --- |
+| Time per lead | 7m 48s | 4m 13s |
+| Leads per hour | 7.69 | 14.23 |
 
-### Manual Process
+That's **46% less time per lead**, which nearly doubled how many organizations we could reach in the same volunteer hours.
 
-- Average time per lead: 7m 48s
-- Throughput: 7.69 leads/hour
+![Time per lead, manual vs AI-assisted](images/time-reduction-per-lead.png)
 
-### AI-Assisted Process
+## Tracking sheet
 
-- Average time per lead: 4m 13s
-- Throughput: 14.23 leads/hour
+Every organization was scored against the same criteria and logged with its outreach date and drafting time. Contact details are hidden here.
 
-## Key Takeaways
+![Outreach tracking sheet with contact details hidden](images/outreach-dashboard.png)
 
-The most valuable lesson from this project was that AI didn't replace the outreach process. Instead, it reduced the administrate work around it. That created more time for relationship building, partnership development, and ultimately serving more people directly.
+## A real example
 
-![Community Outreach Event](images/community-outreach-event.jpg)
+Each email was written for that organization's own programs, not a mass template. This one got a reply within the hour.
 
-## Repository Contents
+![Example outreach email, with addresses hidden](images/outreach-email-example.png)
 
-### Docs
+## What I took away
 
-- case-study-writeup.pdf
-- executive-summary.pdf
-- presentation-deck.pptx
-- data/
-  - outreach-tracking-dashboard.xlsx
+The AI didn't replace the outreach. It cut down the busywork around it, so more of our limited volunteer time went into the conversations and the events themselves.
 
-### Images
+## What's in this repo
 
-- community-outreach-event.jpg
-- efficiency-impact.png
-- nonprofit-workflow-diagram.png
-- outreach-dashboard.png
-- outreach-email-example.png
-- throughput-comparison.png
-- time-reduction-per-lead.png
+- `docs/case-study-writeup.pdf`, `docs/executive-summary.pdf`, `docs/presentation-deck.pptx`: the full write-up
+- `docs/data/outreach-tracking-dashboard.xlsx`: the tracking sheet, with emails and street addresses removed
+- `images/`: charts, screenshots and event photos (guests' faces blurred)
+
+---
+
+Built by [Jon Wright](https://www.linkedin.com/in/jon--wright). Follow the group on Instagram at @communityhealingzone.
