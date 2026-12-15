@@ -8,7 +8,7 @@
 
 ## Background
 
-In August 2024 I started Community Healing Zone, a volunteer-run mutual aid group in Washington, DC. Once a month a small team of 4 to 5 volunteers sets up outdoors and gives free haircuts, clothing and hygiene supplies to neighbors experiencing homelessness. Each event serves about 40 to 50 people.
+In August 2024 I started Community Healing Zone, a volunteer-run mutual aid group in Washington, DC. Once a month a small team of 5 to 7 volunteers sets up outdoors and gives free haircuts, clothing and hygiene supplies to neighbors experiencing homelessness. Each event serves about 40 to 50 people.
 
 At first, donations came from friends and family. That worked until it didn't: we needed steadier partners, and local churches with outreach programs were the natural fit. The trouble was the time it took to find the right ones and write to each of them properly.
 
