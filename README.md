@@ -1,6 +1,6 @@
 # Community Healing Zone: AI-Assisted Partner Outreach
 
-**Volunteer project** · Founder & Community Outreach Lead (Volunteer), since August 2024 · Washington, DC
+**Volunteer project** · Founder & Operations Lead (Volunteer), since August 2024 · Washington, DC
 
 ![A Community Healing Zone volunteer giving a free haircut at a monthly outreach event (guest's face blurred)](images/chz-haircut-outreach.jpg)
 
@@ -8,7 +8,7 @@
 
 ## Background
 
-In August 2024 I started Community Healing Zone, a volunteer-run mutual aid group in Washington, DC. Once a month a small team of 5 to 7 volunteers sets up outdoors and gives free haircuts, clothing and hygiene supplies to neighbors experiencing homelessness. Each event serves about 40 to 50 people.
+In August 2024 I started Community Healing Zone, a volunteer-run mutual aid group in Washington, DC. Once a month a team of 5 to 7 volunteers sets up outdoors and gives free haircuts, clothing and hygiene supplies to neighbors experiencing homelessness. Each event serves about 40 to 50 people. I run it from planning to event day, including donation intake, transport and onsite distribution, using a portable setup I designed to go up and come down fast on a city sidewalk.
 
 At first, donations came from friends and family. That worked until it didn't: we needed steadier partners, and local churches with outreach programs were the natural fit. The trouble was the time it took to find the right ones and write to each of them properly.
 
@@ -42,7 +42,7 @@ I timed the old way and the new way on 10 organizations each.
 | Time per lead | 7m 48s | 4m 13s |
 | Leads per hour | 7.69 | 14.23 |
 
-That's **46% less time per lead**, which nearly doubled how many organizations we could reach in the same volunteer hours.
+That's **46% less time per lead**, so a small volunteer team can reach nearly twice as many partners in the same hours.
 
 ![Time per lead, manual vs AI-assisted](images/time-reduction-per-lead.png)
 
